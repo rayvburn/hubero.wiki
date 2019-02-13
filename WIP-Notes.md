@@ -7,3 +7,6 @@
 `<plugin name="actorN" filename="libactor_plugin_social.so">`
 
 ***
+
+
+* https://bitbucket.org/osrf/gazebo/commits/3794eac
