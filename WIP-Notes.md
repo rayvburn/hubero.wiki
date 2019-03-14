@@ -24,3 +24,11 @@ If Eclipse doesn't recognize ignition library then add the following external in
 And as an include directive use this:
 
 `#include <ignition/math.hh>`
+
+Then in Eclipse run the following:
+
+`Index->Rebuild `
+
+and optionally 
+
+`Index->Freshen All Files`
