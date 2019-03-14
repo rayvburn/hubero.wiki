@@ -10,3 +10,17 @@
 
 
 * https://bitbucket.org/osrf/gazebo/commits/3794eac
+
+***
+
+If Eclipse doesn't recognize ignition library then add the following external include paths:
+
+`/usr/include/ignition/math3`
+
+`/usr/include/ignition/transport3`
+
+`/usr/include/ignition/msgs0`
+
+And as an include directive use this:
+
+`#include <ignition/math.hh>`
