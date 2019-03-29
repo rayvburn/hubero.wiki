@@ -32,3 +32,10 @@ Then in Eclipse run the following:
 and optionally 
 
 `Index->Freshen All Files`
+
+***
+
+`gzserver: /var/lib/jenkins/workspace/gazebo8-debbuilder/build/gazebo-8.6.0/gazebo/common/SkeletonAnimation.cc:147: ignition::math::Matrix4d gazebo::common::NodeAnimation::FrameAt(double, bool) const: Assertion '(t >= 0.0 && t <= 1.0)&&("t is not in the range 0.0..1.0")' failed.
+Aborted (core dumped)`
+
+Cause of above error?
