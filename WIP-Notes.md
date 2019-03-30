@@ -41,3 +41,7 @@ Aborted (core dumped)`
 Above error seems to be caused by immediate actor's big displacement and as an effect setting a big difference in script time:
 
 `this->actor->SetScriptTime(this->actor->ScriptTime() + (_dist_traveled * this->animation_factor))`
+
+***
+
+NOTE: with circular bounding box of an actor it is visible that when he tries to avoid obstacles his path is often similar to parts of a circle
