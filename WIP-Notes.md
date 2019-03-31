@@ -35,6 +35,9 @@ and optionally
 
 ***
 
+when Eclipse STOPPED recognizing symbols and Rebuild or Freshen All Files doesn't help then create a new folder, place some source file in there and run Rebuild again - now the Indexer should run properly and everything should be fixed
+***
+
 `gzserver: /var/lib/jenkins/workspace/gazebo8-debbuilder/build/gazebo-8.6.0/gazebo/common/SkeletonAnimation.cc:147: ignition::math::Matrix4d gazebo::common::NodeAnimation::FrameAt(double, bool) const: Assertion '(t >= 0.0 && t <= 1.0)&&("t is not in the range 0.0..1.0")' failed.
 Aborted (core dumped)`
 
