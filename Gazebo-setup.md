@@ -105,3 +105,10 @@ In a nutshell:
   ```text
   export GAZEBO_MODEL_PATH=/usr/share/gazebo-9/models:~/.gazebo/models_gazebo:${GAZEBO_MODEL_PATH}
   ```
+
+## Summary
+If you applied Gazebo "patch" and installed 3DGems models, you'll end up with `/usr/share/gazebo-9/setup.sh` with `GAZEBO_MODEL_PATH` entry:
+
+```text
+export GAZEBO_MODEL_PATH=/usr/share/gazebo-9/models:~/.gazebo/models_gazebo:~/.gazebo/models_3dgems:${GAZEBO_MODEL_PATH}
+```
