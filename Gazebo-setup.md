@@ -1,5 +1,67 @@
 ## Extra models - [`3DGEMS`](https://data.nvision2.eecs.yorku.ca/3DGEMS/)
 
+Download model archives into `~/.gazebo` directory:
+
+```bash
+cd ~/.gazebo
+mkdir models_3dgems
+cd models_3dgems
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/decoration.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/earthquake.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/electronics.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/food.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/furniture.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/kitchen.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/miscellaneous.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/shapes.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/stationery.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/tools.tar.gz
+wget https://data.nvision2.eecs.yorku.ca/3DGEMS/data/worlds.tar.gz
+```
+
+Unpack these archives:
+
+```bash
+tar -xvzf decoration.tar.gz --strip-components 1
+tar -xvzf earthquake.tar.gz --strip-components 1
+tar -xvzf electronics.tar.gz --strip-components 1
+tar -xvzf food.tar.gz --strip-components 1
+tar -xvzf furniture.tar.gz --strip-components 1
+tar -xvzf kitchen.tar.gz --strip-components 1
+tar -xvzf miscellaneous.tar.gz --strip-components 1
+tar -xvzf shapes.tar.gz --strip-components 1
+tar -xvzf stationery.tar.gz --strip-components 1
+tar -xvzf tools.tar.gz --strip-components 1
+tar -xvzf worlds.tar.gz --strip-components 1
+```
+
+Delete unnecessary archives:
+
+```bash
+rm decoration.tar.gz
+rm earthquake.tar.gz
+rm electronics.tar.gz
+rm food.tar.gz
+rm furniture.tar.gz
+rm kitchen.tar.gz
+rm miscellaneous.tar.gz
+rm shapes.tar.gz
+rm stationery.tar.gz
+rm tools.tar.gz
+rm worlds.tar.gz
+```
+
+Modify Gazebo paths setup:
+
+```bash
+sudo gedit /usr/share/gazebo-9/setup.sh
+``` 
+
+Extend model directories with `~/.gazebo/models_3dgems`:
+
+```text
+export GAZEBO_MODEL_PATH=/usr/share/gazebo-9/models:~/.gazebo/models_3dgems:${GAZEBO_MODEL_PATH}
+```
 
 ## Error connecting to Gazebo model database
 
@@ -38,8 +100,8 @@ In a nutshell:
   export GAZEBO_MODEL_DATABASE_URI="" # http://gazebosim.org/models
   ```
 
-  Extend model directories by changing:
+  Extend model directories with `~/.gazebo/models_gazebo`, e.g.:
 
   ```text
-  export GAZEBO_MODEL_PATH=/usr/share/gazebo-9/models:~/.gazebo/models_gazebo/:${GAZEBO_MODEL_PATH}
+  export GAZEBO_MODEL_PATH=/usr/share/gazebo-9/models:~/.gazebo/models_gazebo:${GAZEBO_MODEL_PATH}
   ```
