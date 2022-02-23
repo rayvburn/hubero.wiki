@@ -106,6 +106,14 @@ In a nutshell:
   export GAZEBO_MODEL_PATH=/usr/share/gazebo-9/models:~/.gazebo/models_gazebo:${GAZEBO_MODEL_PATH}
   ```
 
+## `ignition` config
+
+You may need to modify `servers/url` in `~/.ignition/fuel/config.yaml` to:
+
+```yaml
+url: fuel.ignitionrobotics.org
+```
+
 ## Summary
 If you applied Gazebo "patch" and installed 3DGems models, you'll end up with `/usr/share/gazebo-9/setup.sh` with `GAZEBO_MODEL_PATH` entry:
 
