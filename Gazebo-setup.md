@@ -120,3 +120,9 @@ If you applied Gazebo "patch" and installed 3DGems models, you'll end up with `/
 ```text
 export GAZEBO_MODEL_PATH=/usr/share/gazebo-9/models:~/.gazebo/models_gazebo:~/.gazebo/models_3dgems:${GAZEBO_MODEL_PATH}
 ```
+
+Remember that you must source Gazebo setup before each Gazebo run:
+
+```bash
+source /usr/share/gazebo-9/setup.sh
+```
