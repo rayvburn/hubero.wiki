@@ -126,3 +126,32 @@ Remember that you must source Gazebo setup before each Gazebo run:
 ```bash
 source /usr/share/gazebo-9/setup.sh
 ```
+
+## Actor sensor visualization
+
+To get rid of LiDARs visualization in Gazebo, one should apply this kind of diff (example for `living_room` world`):
+
+```diff
+diff --git a/hubero_bringup_gazebo_ros/worlds/living_room.world b/hubero_bringup_gazebo_ros/worlds/living_room.world
+index 9ad3600..2088798 100644
+--- a/hubero_bringup_gazebo_ros/worlds/living_room.world
++++ b/hubero_bringup_gazebo_ros/worlds/living_room.world
+@@ -7993,7 +7993,7 @@
+         <sensor type="gpu_ray" name="laser">
+         <!-- CS info: x - side axis, y - height, z - person's nose heading -->
+         <pose>0 -0.8 0.55 0 -1.57 -1.57</pose>
+-        <visualize>true</visualize>
++        <visualize>false</visualize>
+         <update_rate>10</update_rate>
+         <ray>
+           <scan>
+@@ -8096,7 +8096,7 @@
+         <sensor type="gpu_ray" name="laser">
+         <!-- CS info: x - side axis, y - height, z - person's nose heading -->
+         <pose>0 -0.8 0.55 0 -1.57 -1.57</pose>
+-        <visualize>true</visualize>
++        <visualize>false</visualize>
+         <update_rate>10</update_rate>
+         <ray>
+           <scan>
+```
