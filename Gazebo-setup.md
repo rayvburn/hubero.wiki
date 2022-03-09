@@ -114,7 +114,7 @@ If you encounter [`api.ignitionfuel.org` error](https://varhowto.com/how-to-fix-
 url: fuel.ignitionrobotics.org
 ```
 
-## Summary
+## Installation summary
 If you applied Gazebo "patch" and installed 3DGems models, you'll end up with `/usr/share/gazebo-9/setup.sh` with `GAZEBO_MODEL_PATH` entry:
 
 ```text
