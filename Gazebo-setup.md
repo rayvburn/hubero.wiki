@@ -63,6 +63,11 @@ Extend model directories with `~/.gazebo/models_3dgems`:
 export GAZEBO_MODEL_PATH=/usr/share/gazebo-9/models:~/.gazebo/models_3dgems:${GAZEBO_MODEL_PATH}
 ```
 
+## Downloading Gazebo models manually
+
+1. Download [`osrf/gazebo_models`](https://github.com/osrf/gazebo_models) into `~/.gazebo/`.
+2. Extend model directories (`GAZEBO_MODEL_PATH`) with `~/.gazebo/gazebo_models`.
+
 ## Error connecting to Gazebo model database
 
 There may be some issues with Gazebo 9.0.0 on Ubuntu **18**. If you see this kind of output in the gazebo console:
