@@ -66,7 +66,12 @@ export GAZEBO_MODEL_PATH=/usr/share/gazebo-9/models:~/.gazebo/models_3dgems:${GA
 ## Downloading Gazebo models manually
 
 1. Download [`osrf/gazebo_models`](https://github.com/osrf/gazebo_models) into `~/.gazebo/`.
-2. Extend model directories (`GAZEBO_MODEL_PATH`) with `~/.gazebo/gazebo_models`.
+
+    ```sh
+    git clone https://github.com/osrf/gazebo_models ~/.gazebo/models_gazebo
+    ```
+
+2. Extend model directories (`GAZEBO_MODEL_PATH` env. variable) with `~/.gazebo/models_gazebo` (similarly as in the section above).
 
 ## Error connecting to Gazebo model database
 
